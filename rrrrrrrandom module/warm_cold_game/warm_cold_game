@@ -1,7 +1,7 @@
 import random
-number = random.randint(10, 99)
-attempts = 0
 while True:
+    number = random.randint(10, 99)
+    attempts = 0
     print("Компьютер загадал одно целое число от 10 до 99. Попробуй угадать его!")
     while True:
         attempt = int(input("\nВведите свой вариант числа: "))
@@ -23,3 +23,5 @@ while True:
         elif replay == "2":
             print("Конец игры. До свидания!")
             exit()
+        else:
+            print("Введите 1 или 2.")
